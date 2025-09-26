@@ -1,0 +1,39 @@
+<!doctype html><html lang="es-MX"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noticias — UNIDET León A.C.</title>
+<link rel="icon" href="logos/logo-unidet.png"><link rel="stylesheet" href="assets/site.css">
+<script>function toggleMenu(){const n=document.querySelector('nav');n.style.display=n.style.display==='block'?'':'block'}</script>
+</head><body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div class="wrap"><div class="row" style="padding:10px 0">
+  <a class="brand" href="index.html" aria-label="Ir al inicio">
+    <img class="brand-logo" src="logos/logo-unidet.png" alt="" aria-hidden="true" onerror="this.style.display='none'">
+  </a>
+  <button class="btn btn-ghost menu-btn" onclick="toggleMenu()">Menú</button>
+  <nav>
+    <a href="admisiones.html">Admisiones</a>
+    <a href="oferta.html">Oferta</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="noticias.html" aria-current="page">Noticias</a>
+    <a href="calendario.html">Calendario</a>
+    <a href="reglamento.html">Reglamento</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</div></div></header>
+
+<main id="contenido"><div class="wrap">
+  <h1>Noticias</h1>
+  <p class="muted">Contenido de ejemplo; reemplazar por publicaciones reales.</p>
+  <section style="margin-top:16px" class="grid-3">
+    <article class="card"><h2>Convocatoria becas 2025</h2><p class="muted">20 Sep 2025</p><p>Consulta requisitos y fechas clave.</p></article>
+    <article class="card"><h2>Curso de inducción</h2><p class="muted">18 Sep 2025</p><p>Material y cronograma.</p></article>
+    <article class="card"><h2>Mantenimiento de plataforma</h2><p class="muted">12 Sep 2025</p><p>Ventana programada y servicios.</p></article>
+  </section>
+</div></main>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;align-items:center">
+  <small>© <span id="y"></span> UNIDET León A.C. • Noticias</small><small><a href="index.html">Volver al inicio</a></small>
+</div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body></html>

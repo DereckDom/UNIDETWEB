@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UNIDET León A.C. — Portal</title>
+  <meta name="description" content="Portal oficial UNIDET León A.C." />
+  <link rel="icon" href="logos/logo-unidet.png" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <script>
+    function toggleMenu(){const nav=document.querySelector('nav');nav.style.display=nav.style.display==='block'?'':'block'}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header>
+    <div class="wrap">
+      <div class="row" style="padding:10px 0">
+        <!-- Solo logo como botón a inicio -->
+        <a class="brand" href="index.html" aria-label="Ir al inicio">
+          <img class="brand-logo" src="logos/logo-unidet.png" alt="" aria-hidden="true" onerror="this.style.display='none'">
+        </a>
+        <button class="btn btn-ghost menu-btn" onclick="toggleMenu()">Menú</button>
+        <nav aria-label="Principal">
+          <a href="admisiones.html">Admisiones</a>
+          <a href="oferta.html">Oferta</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="noticias.html">Noticias</a>
+          <a href="calendario.html">Calendario</a>
+          <a href="reglamento.html">Reglamento</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="faq.html">FAQ</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero">
+      <div class="wrap grid" style="grid-template-columns:1.2fr .8fr;gap:28px">
+        <div class="card">
+          <h1>Portal UNIDET León A.C.</h1>
+          <p class="muted">Usa el menú para visitar cada página independiente.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+            <a class="btn btn-primary" href="admisiones.html">Ir a Admisiones</a>
+            <a class="btn btn-ghost" href="oferta.html">Ver Oferta</a>
+          </div>
+        </div>
+        <aside class="card" aria-label="Accesos rápidos">
+          <h2>Accesos rápidos</h2>
+          <ul class="list">
+            <li><a href="reglamento.html">Reglamento (PDF)</a></li>
+            <li><a href="calendario.html">Calendario académico</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap row">
+      <small>© <span id="y"></span> UNIDET León A.C.</small>
+      <small>Hecho con ❤ • UW-HTML-A</small>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

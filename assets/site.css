@@ -1,0 +1,132 @@
+/* UNIDET León A.C. | CSS unificado (site.css) | UW-HTML-A */
+
+/* ===== Paleta (derivada del logo) ===== */
+:root{
+  --bg:#0e1820;         /* fondo oscuro */
+  --bg-2:#0a1219;       /* gradiente de fondo */
+  --panel:#101a22;      /* paneles/cards */
+  --line:#1c2a34;       /* bordes */
+  --text:#e6f0f2;       /* texto principal */
+  --muted:#9fb3bd;      /* texto secundario */
+
+  --brand:#2B7F95;      /* teal principal */
+  --brand-2:#C2D46D;    /* lima/acento */
+  --brand-3:#77AFC0;    /* teal claro */
+  --brand-4:#1E6B7E;    /* teal profundo */
+
+  --radius:16px;
+  --maxw:1080px;
+}
+
+/* ===== Base ===== */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial;
+  color:var(--text);
+  background:linear-gradient(180deg,var(--bg-2), var(--bg) 35%);
+}
+
+/* ===== Utilidades ===== */
+.wrap{max-width:var(--maxw);margin:auto;padding:0 16px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.grid{display:grid}
+.list{display:grid;gap:12px}
+.muted{color:var(--muted)}
+.badge{display:inline-block;background:#0b141b;border:1px solid var(--line);color:var(--muted);padding:2px 8px;border-radius:999px;font-size:12px}
+
+/* ===== Header & Nav ===== */
+header{position:sticky;top:0;z-index:40;isolation:isolate}
+header{background:rgba(16,26,34,.72);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--line)}
+header::after{
+  /* franja decorativa con colores del logo */
+  content:"";position:absolute;inset:auto 0 -1px 0;height:3px;
+  background:linear-gradient(90deg,var(--brand-2) 0%, var(--brand-3) 25%, var(--brand) 50%, var(--brand-3) 75%, var(--brand-2) 100%);
+  opacity:.9;pointer-events:none
+}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-logo{width:40px;height:40px;border-radius:10px;object-fit:contain;background:#0b141b;padding:4px;border:1px solid var(--line)}
+nav a{display:inline-block;padding:12px 10px;border-radius:10px;color:var(--text);text-decoration:none;font-weight:600}
+nav a:hover{background:#13202a}
+.menu-btn{display:none}
+@media (max-width:900px){nav{display:none}.menu-btn{display:inline-flex}}
+
+/* ===== Botones ===== */
+.btn{appearance:none;border:0;border-radius:12px;padding:10px 14px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn-primary{background:var(--brand);color:#042027}
+.btn-primary:hover{filter:brightness(1.05)}
+.btn-ghost{background:#13202a;color:var(--text)}
+.btn-ghost:hover{background:#162734}
+
+/* ===== Tarjetas, títulos, secciones ===== */
+.card{background:rgba(16,26,34,.85);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.1;margin:0 0 10px}
+h2{font-size:clamp(22px,2.6vw,28px);margin:0 0 10px}
+
+main{isolation:isolate}
+.hero{padding:56px 0 28px;position:relative;overflow:hidden}
+/* halos de color inspirados en el logo */
+.hero::before{
+  content:"";position:absolute;inset:-20% -10% auto -10%;height:60%;
+  background:radial-gradient(800px 400px at 60% -50%, rgba(119,175,192,.25), transparent 60%),
+             radial-gradient(700px 350px at 20% -30%, rgba(194,212,109,.20), transparent 55%);
+  pointer-events:none;filter:saturate(120%) blur(.2px)
+}
+
+/* ===== Grids responsivos ===== */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:1000px){.grid-4{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){.grid-3{grid-template-columns:1fr}}
+@media (max-width:600px){.grid-4{grid-template-columns:1fr}}
+
+/* ===== Formularios ===== */
+label{font-weight:600}
+input,textarea{width:100%;padding:10px 12px;border-radius:10px;border:1px solid #273245;background:#0b141b;color:var(--text)}
+input:focus,textarea:focus{outline:2px solid var(--brand-3);border-color:var(--brand-3)}
+
+/* ===== Footer ===== */
+footer{border-top:1px solid var(--line);margin-top:24px;padding:22px 0;color:var(--muted)}
+
+/* ===== Accesibilidad ===== */
+.skip{position:absolute;left:-9999px;top:auto;overflow:hidden}
+.skip:focus{left:12px;top:12px;background:#000;padding:8px 12px;border-radius:8px}
+
+/* ===== Extras ===== */
+.card:hover{border-color:var(--brand-3)}
+a{position:relative}
+
+/* Mantener el mismo color para links visitados */
+a, a:visited { color: var(--brand); }
+
+/* Pestaña activa del menú (consistente) */
+nav a[aria-current="page"]{
+  background:#13202a;
+  box-shadow: inset 0 -3px 0 var(--brand-2);
+  border-radius:10px;
+}
+
+/* Foco accesible */
+nav a:focus-visible{
+  outline:2px solid var(--brand-3);
+  outline-offset:2px;
+  border-radius:12px;
+}
+
+/* Tamaño del logo (responsive) */
+:root { --logo-size: 64px; }        /* desktop */
+@media (min-width:1200px){ :root { --logo-size: 72px; } }  /* pantallas grandes */
+@media (max-width:900px) { :root { --logo-size: 48px; } }  /* móvil/tablet */
+
+/* Logo sin padding/borde para aprovechar todo el cuadro */
+.brand-logo{
+  width: var(--logo-size);
+  height: var(--logo-size);
+  padding: 0;               /* antes 4px: lo hacía verse más chico */
+  border: 0;                /* quitamos el borde para no “encoger” visualmente */
+  background: transparent;  /* sin fondo */
+  display: block;           /* evita saltos de línea raros */
+  object-fit: contain;
+  border-radius: 8px;       /* opcional, suave */
+}

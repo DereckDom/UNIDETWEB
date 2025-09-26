@@ -1,0 +1,52 @@
+<!doctype html><html lang="es-MX"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contacto — UNIDET León A.C.</title>
+<link rel="icon" href="logos/logo-unidet.png"><link rel="stylesheet" href="assets/site.css">
+<script>function toggleMenu(){const n=document.querySelector('nav');n.style.display=n.style.display==='block'?'':'block'}</script>
+</head><body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div class="wrap"><div class="row" style="padding:10px 0">
+  <a class="brand" href="index.html" aria-label="Ir al inicio">
+    <img class="brand-logo" src="logos/logo-unidet.png" alt="" aria-hidden="true" onerror="this.style.display='none'">
+  </a>
+  <button class="btn btn-ghost menu-btn" onclick="toggleMenu()">Menú</button>
+  <nav>
+    <a href="admisiones.html">Admisiones</a>
+    <a href="oferta.html">Oferta</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="calendario.html">Calendario</a>
+    <a href="reglamento.html">Reglamento</a>
+    <a href="contacto.html" aria-current="page">Contacto</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</div></div></header>
+
+<main id="contenido"><div class="wrap">
+  <h1>Contacto</h1>
+  <section style="margin-top:16px;display:grid;grid-template-columns:2fr 1fr;gap:16px">
+    <div class="card" aria-label="Formulario de contacto">
+      <form action="#" method="post">
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" autocomplete="name" required>
+        <label for="email">Correo</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="msg">Mensaje</label>
+        <textarea id="msg" name="mensaje" rows="6" required></textarea>
+        <button class="btn btn-primary" type="submit">Enviar</button>
+        <p class="muted">También puedes escribir a <a href="mailto:contacto@unidet.example">contacto@unidet.example</a></p>
+      </form>
+    </div>
+    <aside class="card">
+      <h2>Ubicación y teléfono</h2>
+      <ul class="list"><li>Dirección: (pendiente)</li><li>Tel: (000) 000 0000</li><li>Horario: Lun–Vie 9:00–17:00</li></ul>
+      <div style="aspect-ratio:16/9;background:#0b141b;border:1px dashed #2a3b46;border-radius:12px;display:grid;place-items:center;color:#7b96a6">Mapa (placeholder)</div>
+    </aside>
+  </section>
+</div></main>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;align-items:center">
+  <small>© <span id="y"></span> UNIDET León A.C. • Contacto</small><small><a href="index.html">Volver al inicio</a></small>
+</div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body></html>

@@ -1,0 +1,43 @@
+<!doctype html><html lang="es-MX"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Servicios Escolares — UNIDET León A.C.</title>
+<link rel="icon" href="logos/logo-unidet.png"><link rel="stylesheet" href="assets/site.css">
+<script>function toggleMenu(){const n=document.querySelector('nav');n.style.display=n.style.display==='block'?'':'block'}</script>
+</head><body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div class="wrap"><div class="row" style="padding:10px 0">
+  <a class="brand" href="index.html" aria-label="Ir al inicio">
+    <img class="brand-logo" src="logos/logo-unidet.png" alt="" aria-hidden="true" onerror="this.style.display='none'">
+  </a>
+  <button class="btn btn-ghost menu-btn" onclick="toggleMenu()">Menú</button>
+  <nav>
+    <a href="admisiones.html">Admisiones</a>
+    <a href="oferta.html">Oferta</a>
+    <a href="servicios.html" aria-current="page">Servicios</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="calendario.html">Calendario</a>
+    <a href="reglamento.html">Reglamento</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</div></div></header>
+
+<main id="contenido"><div class="wrap">
+  <h1>Servicios Escolares</h1>
+  <section style="margin-top:16px" class="grid-3">
+    <div class="card"><h2>Trámites</h2><ul class="list">
+      <li>Constancias (estudio/inscripción)</li><li>Kárdex e historial</li>
+      <li>Revalidación y equivalencias</li><li>Servicio social y titulación</li>
+    </ul></div>
+    <div class="card"><h2>Horarios de atención</h2><p>Lun–Vie: 9:00–17:00</p><p class="muted">Sujeto a cambios en vacaciones.</p></div>
+    <div class="card"><h2>Formatos</h2><ul class="list">
+      <li><a href="#">Solicitud de constancia (PDF)</a></li><li><a href="#">Revalidación (PDF)</a></li>
+    </ul></div>
+  </section>
+</div></main>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;align-items:center">
+  <small>© <span id="y"></span> UNIDET León A.C. • Servicios</small><small><a href="index.html">Volver al inicio</a></small>
+</div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body></html>
